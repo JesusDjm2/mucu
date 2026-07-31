@@ -1,15 +1,20 @@
 <?php
 
-use App\Http\Controllers\AdminController;
+use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\EventController;
+use App\Http\Controllers\Admin\ReservationController;
+use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\LandingController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [LandingController::class, 'index'])->name('home');
 Route::post('/reservas', [LandingController::class, 'storeReservation'])->name('reservas.store');
 
-Route::middleware(['auth', 'can:view-admin-panel'])->group(function () {
-    Route::get('/admin', [AdminController::class, 'index'])->name('admin.dashboard');
-    Route::post('/admin/events', [AdminController::class, 'storeEvent'])->name('admin.events.store');
+Route::middleware(['auth', 'can:view-admin-panel'])->prefix('admin')->name('admin.')->group(function () {
+    Route::get('/', [DashboardController::class, 'index'])->name('dashboard');
+    Route::resource('events', EventController::class)->except('show');
+    Route::resource('reservations', ReservationController::class)->except('show');
+    Route::resource('users', UserController::class)->except('show');
 });
 
 Route::get('/login', function () {

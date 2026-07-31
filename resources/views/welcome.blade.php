@@ -20,24 +20,20 @@
         <header id="site-header" class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-stone-200 transition-shadow" data-header>
             <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
                 <div class="flex h-18 items-center justify-between py-2">
-
                     {{-- Logo --}}
                     <a href="{{ route('home') }}" class="flex items-center shrink-0">
                         <img src="{{ asset('img/Logo-mucu.png') }}" alt="MUCU Museo" class="h-9 w-auto">
                     </a>
-
                     {{-- Desktop nav --}}
                     <nav class="hidden lg:flex items-center gap-1">
                         <a href="{{ route('home') }}" class="px-4 py-2 text-sm font-medium text-stone-700 hover:text-brand-teal rounded-md hover:bg-stone-100 transition-colors">Inicio</a>
                         <a href="#quienes-somos" class="px-4 py-2 text-sm font-medium text-stone-700 hover:text-brand-teal rounded-md hover:bg-stone-100 transition-colors">Quiénes somos</a>
-
                         {{-- Megamenu trigger --}}
                         <div class="relative group">
                             <button type="button" class="flex items-center gap-1 px-4 py-2 text-sm font-medium text-stone-700 hover:text-brand-teal rounded-md hover:bg-stone-100 transition-colors">
                                 Salas
                                 <svg class="w-3.5 h-3.5 transition-transform group-hover:rotate-180" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.293l3.71-4.06a.75.75 0 111.08 1.04l-4.25 4.65a.75.75 0 01-1.08 0l-4.25-4.65a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
                             </button>
-
                             {{-- Megamenu panel --}}
                             <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-opacity duration-150 absolute left-1/2 top-full -translate-x-1/2 pt-3 w-screen max-w-3xl">
                                 <div class="rounded-2xl border border-stone-200 bg-white shadow-2xl p-8 grid grid-cols-3 gap-8">
