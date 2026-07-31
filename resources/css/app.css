@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-display: 'Playfair Display', ui-serif, Georgia, serif;
+
+    /* MUCU brand palette */
+    --color-brand-teal: #0D918E;
+    --color-brand-teal-dark: #0A6F6C;
+    --color-brand-teal-light: #8FD1CE;
+    --color-brand-orange: #F56A05;
+    --color-brand-purple: #5C0D83;
+    --color-brand-pink: #DA0747;
+}
